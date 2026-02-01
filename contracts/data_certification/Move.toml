@@ -1,0 +1,11 @@
+[package]
+name = "data_certification"
+version = "0.1.0"
+authors = ["SmileX Team"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "main" }
+
+[addresses]
+owner = "0x0"
+package = "0x0"
